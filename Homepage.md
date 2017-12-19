@@ -1,0 +1,1 @@
+These are notes from a Vim Learning Group
