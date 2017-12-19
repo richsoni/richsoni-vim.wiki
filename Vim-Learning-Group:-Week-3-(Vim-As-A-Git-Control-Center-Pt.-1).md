@@ -1,3 +1,5 @@
+2017-12-19
+
 # Q/A
 
 * *How do you typically jump through your files? lets say i'm looking at `Component.js` how do you like jump lines quickly?*  ```{``` and ```}``` `gg` and `G`.  Learn more here `:h paragraph`, `:h {`, `:h motion.txt`
