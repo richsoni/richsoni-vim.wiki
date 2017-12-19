@@ -26,5 +26,9 @@ There are different modes you can be in:
 # Advise
 
 To begin with, focus on getting small tasks done.
+
 You will be bombarded with information, and a lot of it wont stick.
+
 Just use what you remember, and then relearn what you need to.
+
+Vim is about being productive, so focus on being productive.
